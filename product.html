@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STRIDE Apex-01 — Performance Street Runner</title>
+  <meta name="description" content="STRIDE sneakers and heavyweight streetwear. Select your colorway and size with US/UK conversion and 30-day free wear-test returns.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/stride.css">
+</head>
+<body>
+  <div class="promo-strip">
+    Free Express Shipping over $150 · 30-Day Free Wear-Test Returns · Use code <strong>STRIDE10</strong> for 10% off
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark" aria-label="STRIDE Home">
+        <span>STRIDE</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="drops.html" class="nav-link">Drops</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="product.html" class="nav-link" aria-current="page">Apex-01</a>
+        <a href="drops.html#support" class="nav-link">Sizing &amp; Returns</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-pill-btn" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count-badge t-num" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="t-h2">Home</a>
+    <a href="drops.html" class="t-h2">Drops</a>
+    <a href="shop.html" class="t-h2">Shop All</a>
+    <a href="product.html" class="t-h2">Apex-01</a>
+    <a href="drops.html#support" class="t-h2">Sizing &amp; Returns</a>
+  </div>
+
+  <main>
+    <section class="section-pad" style="padding-top:2rem;">
+      <div class="container">
+        <p style="font-size:0.84rem; color:var(--ink-secondary); margin:0 0 1.5rem;">
+          <a href="index.html">Home</a> / <a href="shop.html" id="pdpCatCrumb">Sneakers</a> / <strong style="color:var(--ink-primary);" id="pdpNameCrumb">STRIDE Apex-01</strong>
+        </p>
+
+        <div class="pdp-layout">
+          <!-- Left: 4-Angle Studio Gallery -->
+          <div class="pdp-gallery">
+            <div class="pdp-gallery-item">
+              <img id="pdpMainImg" src="assets/images/apex-black.jpg" alt="STRIDE product main view" width="700" height="700">
+            </div>
+            <div class="pdp-gallery-item">
+              <img id="pdpImg2" src="assets/images/macro-knit.jpg" alt="STRIDE material detail" width="700" height="700">
+            </div>
+            <div class="pdp-gallery-item">
+              <img id="pdpImg3" src="assets/images/onfoot-concrete.jpg" alt="STRIDE on-foot lifestyle view" width="700" height="700" loading="lazy">
+            </div>
+            <div class="pdp-gallery-item">
+              <img id="pdpImg4" src="assets/images/apex-bone.jpg" alt="STRIDE alternate studio angle" width="700" height="700" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Right: Buy Box -->
+          <div>
+            <span class="t-eyebrow" style="color:var(--signal);">IN STOCK · SHIPS WITHIN 24 HOURS</span>
+            <h1 class="t-h2" id="pdpTitle" style="margin-top:0.35rem;">STRIDE Apex-01</h1>
+            <div style="display:flex; align-items:center; gap:1rem; margin-top:0.5rem; margin-bottom:1.25rem;">
+              <span id="pdpPrice" class="t-num" style="font-size:1.35rem; font-weight:700;">$185.00</span>
+              <a href="#reviews" style="font-size:0.88rem; color:var(--ink-secondary); text-decoration:underline;">4.9 ★ (248 Fit Reviews)</a>
+            </div>
+
+            <p id="pdpDesc" style="color:var(--ink-secondary); margin:0 0 1.5rem;">
+              Lightweight street runner built with a seamless 3D-knitted upper and dual-density foam. Designed for 10,000+ daily steps with zero break-in time.
+            </p>
+
+            <!-- Colorway Picker -->
+            <div style="margin-bottom:1.5rem;">
+              <div style="font-size:0.86rem; margin-bottom:0.55rem;">
+                Colorway: <strong id="pdpColorLabel">Obsidian / Signal</strong>
+              </div>
+              <div id="pdpSwatchRow" style="display:flex; gap:0.65rem;" role="group" aria-label="Select colorway"></div>
+            </div>
+
+            <!-- Size Picker with US/UK Toggle -->
+            <div style="margin-bottom:1.5rem;">
+              <div class="size-header">
+                <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+                  <span id="pdpSizeHeading" style="font-size:0.9rem; font-weight:700;">Select Size (Men's US)</span>
+                  <button type="button" id="openSizeGuideBtn" style="font-size:0.82rem; font-weight:600; text-decoration:underline; min-height:44px; min-width:44px; display:inline-flex; align-items:center;">Size Guide</button>
+                </div>
+                <div class="unit-toggle" id="pdpUnitToggle" role="group" aria-label="Size unit">
+                  <button type="button" class="unit-btn is-active" data-unit="US">US</button>
+                  <button type="button" class="unit-btn" data-unit="UK">UK</button>
+                </div>
+              </div>
+
+              <div class="size-grid" id="pdpSizeGrid"></div>
+
+              <div style="margin-top:0.55rem; font-size:0.82rem; color:var(--ink-secondary); display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+                <span id="pdpUnisexNote">Unisex sizing — women size down 1.5</span>
+                <a href="drops.html" style="font-weight:600; text-decoration:underline;">Size sold out? Get restock alert →</a>
+              </div>
+
+              <p id="pdpSizeError" style="display:none; color:var(--signal); font-size:0.84rem; font-weight:600; margin:0.65rem 0 0;" aria-live="assertive">
+                Please select an available size before adding to your bag.
+              </p>
+
+              <div class="fit-bar">
+                <span style="font-weight:700; color:var(--success);">✓ Fits True to Size</span>
+                <span id="pdpFitNote" style="color:var(--ink-secondary);">88% of buyers recommend your normal sneaker size.</span>
+              </div>
+            </div>
+
+            <button type="button" id="pdpAddBtn" class="btn-pill-dark" style="width:100%; min-height:52px; font-size:1rem;">
+              Add to Bag — $185
+            </button>
+
+            <p style="font-size:0.82rem; color:var(--ink-secondary); text-align:center; margin:0.75rem 0 1.5rem;">
+              Free Express Shipping ($150+) · 30-Day Free Wear-Test Returns
+            </p>
+
+            <!-- Materials & Care Accordion -->
+            <div>
+              <div class="faq-row">
+                <button type="button" class="faq-btn" aria-expanded="false">
+                  <span>Materials &amp; Weight</span>
+                  <span data-faq-icon>+</span>
+                </button>
+                <div class="faq-panel" id="pdpMaterialsText">
+                  268g (US 10). Breathable recycled 3D-knitted upper, dual-density EVA foam midsole, and high-grip carbon rubber outsole.
+                </div>
+              </div>
+              <div class="faq-row">
+                <button type="button" class="faq-btn" aria-expanded="false">
+                  <span>30-Day Wear-Test Guarantee</span>
+                  <span data-faq-icon>+</span>
+                </button>
+                <div class="faq-panel">
+                  Wear them indoors or on a short neighborhood walk. Need a half-size swap or refund? Print a prepaid return label in 30 seconds.
+                </div>
+              </div>
+              <div class="faq-row">
+                <button type="button" class="faq-btn" aria-expanded="false">
+                  <span>Cleaning &amp; Care</span>
+                  <span data-faq-icon>+</span>
+                </button>
+                <div class="faq-panel">
+                  Spot-clean with cold water and mild soap, then air dry away from direct heat. Do not machine-dry.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Fit Reviews Section -->
+    <section class="section-gray" id="reviews">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; margin-bottom:2rem;">
+          <div>
+            <span class="t-eyebrow">4.9 ★ · 248 VERIFIED FIT REVIEWS</span>
+            <h2 class="t-h2" style="margin-top:0.35rem;">Customer Fit Feedback</h2>
+          </div>
+          <span style="font-size:0.9rem; font-weight:600; color:var(--success);">88% say True to Size</span>
+        </div>
+
+        <div class="product-grid-3">
+          <div class="review-tile" style="background:var(--surface-white);">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; color:var(--ink-secondary);">
+              <strong>Marcus T. · Verified Buyer</strong>
+              <span>Bought US 10.5</span>
+            </div>
+            <p style="margin:0; font-weight:500;">
+              “Wore them straight out of the box for a 12-hour travel day. True to my normal size with zero heel slip.”
+            </p>
+            <span style="font-size:0.8rem; color:var(--success); font-weight:600;">Fit: True to Size · Normal Width</span>
+          </div>
+
+          <div class="review-tile" style="background:var(--surface-white);">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; color:var(--ink-secondary);">
+              <strong>Elena K. · Verified Buyer</strong>
+              <span>Bought US 8 (Women's 9.5)</span>
+            </div>
+            <p style="margin:0; font-weight:500;">
+              “Sized down 1.5 from my women's size and the fit is spot on. Soft knit upper means zero pinky-toe pinch.”
+            </p>
+            <span style="font-size:0.8rem; color:var(--success); font-weight:600;">Fit: True to Size · Comfort 5/5</span>
+          </div>
+
+          <div class="review-tile" style="background:var(--surface-white);">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; color:var(--ink-secondary);">
+              <strong>Devon R. · Verified Buyer</strong>
+              <span>Bought Size L Hoodie</span>
+            </div>
+            <p style="margin:0; font-weight:500;">
+              “6'1\" and 180 lbs—Size L hits right at the belt line with a proper boxy drape. Heavyweight 480gsm fabric holds its shape.”
+            </p>
+            <span style="font-size:0.8rem; color:var(--success); font-weight:600;">Fit: Relaxed Boxy · 480gsm Cotton</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="brand-wordmark" style="margin-bottom:0.75rem;">
+            <span>STRIDE</span>
+            <span class="brand-dot" aria-hidden="true"></span>
+          </div>
+          <p>214 Mercer Street, SoHo</p>
+          <p>New York, NY 10012</p>
+          <p style="margin-top:0.5rem;">Mon–Sat 10:00–20:00 · Sun 11:00–18:00</p>
+          <p style="margin-top:0.5rem;">support@stridefootwear.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="shop.html">All Sneakers &amp; Apparel</a>
+          <a href="product.html?id=apex-black">STRIDE Apex-01 ($185)</a>
+          <a href="drops.html">Upcoming Drops</a>
+          <a href="product.html?id=hoodie-black">Heavyweight Fleece</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="drops.html#support">30-Day Free Wear-Test Returns</a>
+          <a href="product.html">US / UK / EU Size Guide</a>
+          <a href="drops.html">Restock Alerts</a>
+          <a href="drops.html#support">24-Hour Dispatch Info</a>
+        </div>
+        <div class="footer-col">
+          <h4>Free Express Shipping</h4>
+          <p>Orders over $150 ship free with 30-day no-questions-asked size exchanges.</p>
+          <button type="button" class="btn-pill-signal" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Your Bag</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 STRIDE FOOTWEAR INC. · ALL RIGHTS RESERVED</span>
+        <span>USE CODE <strong>STRIDE10</strong> FOR 10% OFF</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Size Guide Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="sizeGuideDrawer" role="dialog" aria-modal="true" aria-label="Size Guide">
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-hairline); margin-bottom:1.25rem;">
+        <h2 class="t-h3">Footwear &amp; Apparel Size Guide</h2>
+        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--ink-secondary); margin-bottom:1rem;">
+        Sneakers are listed in <strong>Men's US</strong> (women size down 1.5). Wide feet? Size up 0.5.
+      </p>
+      <table style="width:100%; border-collapse:collapse; font-size:0.84rem; text-align:left; margin-bottom:1.5rem;" class="t-num">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border-hairline);">
+            <th style="padding:0.45rem 0;">Men's US</th>
+            <th style="padding:0.45rem 0;">UK</th>
+            <th style="padding:0.45rem 0;">EU</th>
+            <th style="padding:0.45rem 0;">CM</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">7</td><td>6</td><td>40</td><td>25.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">7.5</td><td>6.5</td><td>40.5</td><td>25.5</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">8</td><td>7</td><td>41</td><td>26.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">8.5</td><td>7.5</td><td>42</td><td>26.5</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">9</td><td>8</td><td>42.5</td><td>27.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">9.5</td><td>8.5</td><td>43</td><td>27.5</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">10</td><td>9</td><td>44</td><td>28.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">10.5</td><td>9.5</td><td>44.5</td><td>28.5</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">11</td><td>10</td><td>45</td><td>29.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">11.5</td><td>10.5</td><td>45.5</td><td>29.5</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">12</td><td>11</td><td>46</td><td>30.0</td></tr>
+          <tr style="border-bottom:1px solid var(--border-hairline);"><td style="padding:0.4rem 0;">13</td><td>12</td><td>47.5</td><td>31.0</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:0.84rem; color:var(--ink-secondary); margin:0;">
+        <strong>Apparel (Hoodies &amp; Joggers):</strong> S (Chest 36–38"), M (38–40"), L (40–42"), XL (42–44").
+      </p>
+    </div>
+  </aside>
+
+  <!-- Global Slide-Out Shopping Bag Drawer -->
+  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <h2 class="t-h3">Your Bag</h2>
+        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
+      </div>
+      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <div id="bagShipText" style="font-size:0.84rem;">Add $150 more for Free Express Shipping</div>
+        <div class="ship-bar-track"><div id="bagShipFill" class="ship-bar-fill" style="width:0%;"></div></div>
+      </div>
+      <div id="bagItemsList"></div>
+    </div>
+    <div style="border-top:1px solid var(--border-hairline); padding-top:1rem;">
+      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
+        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try STRIDE10)" aria-label="Promo code">
+        <button type="button" id="bagPromoBtn" class="btn-pill-light" style="min-height:44px; padding:0 1.15rem;">Apply</button>
+      </div>
+      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.75rem;"></p>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Subtotal</span>
+        <span id="bagSubtotal" class="t-num">$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Express Shipping</span>
+        <span id="bagShippingVal" class="t-num">$0.00</span>
+      </div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--success);">
+        <span>Discount</span>
+        <span id="bagDiscountVal" class="t-num">-$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
+        <span>Total</span>
+        <span id="bagTotal" class="t-num">$0.00</span>
+      </div>
+      <form id="bagCheckoutForm" novalidate style="display:flex; flex-direction:column; gap:0.6rem;">
+        <input type="text" id="chkName" class="field-input" placeholder="Full Name" required aria-label="Full Name">
+        <input type="email" id="chkEmail" class="field-input" placeholder="Email Address" required aria-label="Email Address">
+        <input type="text" id="chkAddress" class="field-input" placeholder="Shipping Street, City & ZIP" required aria-label="Shipping Address">
+        <button type="submit" class="btn-pill-dark" style="width:100%; margin-top:0.25rem;">Checkout Now →</button>
+      </form>
+      <p id="bagCheckoutMsg" style="display:none; font-size:0.84rem; margin:0.75rem 0 0;"></p>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="assets/js/stride-app.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const PRODUCTS = {
+        "apex-black": {
+          name: "STRIDE Apex-01",
+          cat: "Sneakers",
+          price: 185,
+          desc: "Lightweight street runner built with a seamless 3D-knitted upper and dual-density foam. Designed for 10,000+ daily steps with zero break-in time.",
+          fitNote: "88% of buyers recommend your normal sneaker size.",
+          materials: "268g (US 10). Breathable recycled 3D-knitted upper, dual-density EVA foam midsole, and carbon rubber outsole.",
+          type: "shoes",
+          gallery: ["assets/images/apex-black.jpg", "assets/images/macro-knit.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/apex-bone.jpg"],
+          swatches: [
+            { color: "Obsidian / Signal", bg: "linear-gradient(135deg, #111111 70%, #FF4D00 70%)", img: "assets/images/apex-black.jpg", oos: [8.5, 12] },
+            { color: "Bone / Chalk", bg: "#E5E5E2", img: "assets/images/apex-bone.jpg", oos: [7, 11.5] }
+          ]
+        },
+        "apex-bone": {
+          name: "STRIDE Apex-01",
+          cat: "Sneakers",
+          price: 185,
+          desc: "Lightweight street runner built with a seamless 3D-knitted upper and dual-density foam. Designed for 10,000+ daily steps with zero break-in time.",
+          fitNote: "88% of buyers recommend your normal sneaker size.",
+          materials: "268g (US 10). Breathable recycled 3D-knitted upper, dual-density EVA foam midsole, and carbon rubber outsole.",
+          type: "shoes",
+          gallery: ["assets/images/apex-bone.jpg", "assets/images/macro-knit.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/apex-black.jpg"],
+          swatches: [
+            { color: "Bone / Chalk", bg: "#E5E5E2", img: "assets/images/apex-bone.jpg", oos: [7, 11.5] },
+            { color: "Obsidian / Signal", bg: "linear-gradient(135deg, #111111 70%, #FF4D00 70%)", img: "assets/images/apex-black.jpg", oos: [8.5, 12] }
+          ]
+        },
+        "vortex-white": {
+          name: "Vortex Court Low",
+          cat: "Sneakers",
+          price: 160,
+          desc: "Crisp full-grain Italian leather court sneaker with perforated side panels, cobalt heel tab, and stitched cream cupsole.",
+          fitNote: "True to size with a slightly wider court toe box.",
+          materials: "Full-grain Italian calfskin upper, OrthoLite cushioned footbed, and stitched rubber cupsole.",
+          type: "shoes",
+          gallery: ["assets/images/vortex-white.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/vortex-white.jpg", "assets/images/macro-knit.jpg"],
+          swatches: [
+            { color: "Optic White / Cobalt", bg: "linear-gradient(135deg, #FFFFFF 70%, #0055FF 70%)", img: "assets/images/vortex-white.jpg", oos: [7, 13] }
+          ]
+        },
+        "trail-orange": {
+          name: "Terra Lug Trail",
+          cat: "Sneakers",
+          price: 195,
+          desc: "All-weather trail runner featuring water-repellent ripstop mesh, reinforced toe bumper, and deep multi-directional traction lugs.",
+          fitNote: "True to size; room for thicker trail socks.",
+          materials: "Water-repellent ballistic ripstop upper, rock-plate midsole, and 4mm lugged traction outsole.",
+          type: "shoes",
+          gallery: ["assets/images/trail-orange.jpg", "assets/images/macro-knit.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/trail-orange.jpg"],
+          swatches: [
+            { color: "Signal Orange / Charcoal", bg: "linear-gradient(135deg, #FF4D00 65%, #3A3A3D 65%)", img: "assets/images/trail-orange.jpg", oos: [7.5, 12] }
+          ]
+        },
+        "hoodie-black": {
+          name: "Studio Box Hoodie",
+          cat: "Streetwear",
+          price: 125,
+          desc: "480gsm heavyweight organic cotton fleece hoodie with dropped shoulders, double-lined hood, and clean boxy drape.",
+          fitNote: "Relaxed boxy fit — model is 6'1\" wearing Size L.",
+          materials: "100% 480gsm ring-spun organic French terry cotton. Pre-shrunk and garment-washed.",
+          type: "apparel",
+          gallery: ["assets/images/hoodie-black.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/hoodie-black.jpg", "assets/images/macro-knit.jpg"],
+          swatches: [
+            { color: "Washed Charcoal", bg: "#2B2D30", img: "assets/images/hoodie-black.jpg", oos: [] }
+          ]
+        },
+        "jogger-black": {
+          name: "Ripstop Track Jogger",
+          cat: "Streetwear",
+          price: 110,
+          desc: "Water-repellent stretch ripstop joggers with articulated knees and tapered ankle cuffs designed to showcase low-top sneakers.",
+          fitNote: "True to waist size with an adjustable internal drawcord.",
+          materials: "4-way stretch water-repellent nylon ripstop with zip-secure side pockets.",
+          type: "apparel",
+          gallery: ["assets/images/onfoot-concrete.jpg", "assets/images/hoodie-black.jpg", "assets/images/onfoot-concrete.jpg", "assets/images/apex-black.jpg"],
+          swatches: [
+            { color: "Jet Black", bg: "#111111", img: "assets/images/onfoot-concrete.jpg", oos: [] }
+          ]
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const pid = PRODUCTS[params.get("id")] ? params.get("id") : "apex-black";
+      const prod = PRODUCTS[pid];
+
+      const usSizes = [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13];
+      const apparelSizes = ["Size S", "Size M", "Size L", "Size XL"];
+      let unit = "US";
+      let selectedSize = null;
+      let activeSwatch = prod.swatches[0];
+
+      document.getElementById("pdpCatCrumb").textContent = prod.cat;
+      document.getElementById("pdpNameCrumb").textContent = prod.name;
+      document.getElementById("pdpTitle").textContent = prod.name;
+      document.getElementById("pdpPrice").textContent = `$${prod.price}.00`;
+      document.getElementById("pdpDesc").textContent = prod.desc;
+      document.getElementById("pdpFitNote").textContent = prod.fitNote;
+      document.getElementById("pdpMaterialsText").textContent = prod.materials;
+      document.getElementById("pdpAddBtn").textContent = `Add to Bag — $${prod.price}`;
+      document.getElementById("pdpMainImg").src = prod.gallery[0];
+      document.getElementById("pdpImg2").src = prod.gallery[1];
+      document.getElementById("pdpImg3").src = prod.gallery[2];
+      document.getElementById("pdpImg4").src = prod.gallery[3];
+
+      if (prod.type === "apparel") {
+        document.getElementById("pdpSizeHeading").textContent = "Select Size";
+        document.getElementById("pdpUnitToggle").style.display = "none";
+        document.getElementById("pdpUnisexNote").textContent = "Standard US/EU unisex streetwear sizing";
+      }
+
+      function renderSwatches() {
+        const row = document.getElementById("pdpSwatchRow");
+        document.getElementById("pdpColorLabel").textContent = activeSwatch.color;
+        row.innerHTML = prod.swatches
+          .map(
+            (sw, i) => `
+            <button type="button" class="swatch-dot-btn ${sw.color === activeSwatch.color ? "is-active" : ""}" data-sw-idx="${i}" aria-label="${sw.color}">
+              <span class="swatch-dot-fill" style="background:${sw.bg};"></span>
+            </button>`
+          )
+          .join("");
+        row.querySelectorAll("[data-sw-idx]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeSwatch = prod.swatches[Number(btn.getAttribute("data-sw-idx"))];
+            if (activeSwatch.oos.includes(selectedSize)) selectedSize = null;
+            document.getElementById("pdpMainImg").src = activeSwatch.img;
+            renderSwatches();
+            renderSizes();
+          });
+        });
+      }
+
+      function renderSizes() {
+        const grid = document.getElementById("pdpSizeGrid");
+        const list = prod.type === "apparel" ? apparelSizes : usSizes;
+        grid.innerHTML = list
+          .map((val) => {
+            const label = prod.type === "apparel" ? val : unit === "US" ? `US ${val}` : `UK ${val - 1}`;
+            const disabled = prod.type === "shoes" && activeSwatch.oos.includes(val);
+            const active = selectedSize === val && !disabled;
+            return `<button type="button" class="size-btn ${active ? "is-selected" : ""}" data-sz="${val}" ${disabled ? 'disabled aria-disabled="true" title="Sold Out"' : ""}>${label}</button>`;
+          })
+          .join("");
+
+        grid.querySelectorAll(".size-btn:not(:disabled)").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const raw = btn.getAttribute("data-sz");
+            selectedSize = prod.type === "apparel" ? raw : Number(raw);
+            document.getElementById("pdpSizeError").style.display = "none";
+            renderSizes();
+          });
+        });
+      }
+
+      document.querySelectorAll("[data-unit]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-unit]").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          unit = btn.getAttribute("data-unit");
+          renderSizes();
+        });
+      });
+
+      document.getElementById("openSizeGuideBtn").addEventListener("click", () => {
+        window.openStrideDrawer?.("sizeGuideDrawer");
+      });
+
+      document.getElementById("pdpAddBtn").addEventListener("click", () => {
+        if (!selectedSize) {
+          document.getElementById("pdpSizeError").style.display = "block";
+          return;
+        }
+        const sizeLabel = prod.type === "apparel" ? selectedSize : unit === "US" ? `US ${selectedSize}` : `UK ${selectedSize - 1}`;
+        window.StrideStore.addItem({
+          id: `${pid}-${activeSwatch.color.toLowerCase().replace(/[^a-z]/g, "")}`,
+          name: prod.name,
+          colorway: activeSwatch.color,
+          size: sizeLabel,
+          price: prod.price,
+          img: activeSwatch.img
+        });
+      });
+
+      renderSwatches();
+      renderSizes();
+    });
+  </script>
+</body>
+</html>

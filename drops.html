@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drops, Restocks &amp; Returns — STRIDE Footwear</title>
+  <meta name="description" content="Upcoming STRIDE sneaker drops, restock alerts, 30-day free wear-test returns, and sizing support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/stride.css">
+</head>
+<body>
+  <div class="promo-strip">
+    Free Express Shipping over $150 · 30-Day Free Wear-Test Returns · Use code <strong>STRIDE10</strong> for 10% off
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark" aria-label="STRIDE Home">
+        <span>STRIDE</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="drops.html" class="nav-link" aria-current="page">Drops</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="product.html" class="nav-link">Apex-01</a>
+        <a href="drops.html#support" class="nav-link">Sizing &amp; Returns</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-pill-btn" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count-badge t-num" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="t-h2">Home</a>
+    <a href="drops.html" class="t-h2">Drops</a>
+    <a href="shop.html" class="t-h2">Shop All</a>
+    <a href="product.html" class="t-h2">Apex-01</a>
+    <a href="drops.html#support" class="t-h2">Sizing &amp; Returns</a>
+  </div>
+
+  <main>
+    <!-- Upcoming Release Calendar -->
+    <section class="section-pad" style="padding-top:2.5rem;">
+      <div class="container">
+        <span class="t-eyebrow" style="color:var(--signal);">RELEASE CALENDAR</span>
+        <h1 class="t-h2" style="margin-top:0.35rem; margin-bottom:2rem;">Upcoming Drops &amp; Restocks</h1>
+
+        <div class="product-grid-3">
+          <div class="story-tile">
+            <img src="assets/images/trail-orange.jpg" alt="Terra Lug Signal Pack" width="600" height="450">
+            <div class="story-tile-body">
+              <span class="t-eyebrow" style="color:var(--signal);">RELEASING IN <span class="t-num" data-countdown="86400">23:59:40</span></span>
+              <h2 class="t-h3" style="margin-top:0.35rem;">Terra Lug — Signal Pack</h2>
+              <p style="color:var(--ink-secondary); font-size:0.9rem;">$195 · Water-repellent ripstop trail runner with lugged traction sole.</p>
+              <button type="button" class="btn-pill-dark" style="width:100%; min-height:44px;" data-notify-drop="Terra Lug — Signal Pack">Notify Me</button>
+            </div>
+          </div>
+
+          <div class="story-tile">
+            <img src="assets/images/vortex-white.jpg" alt="Vortex Cobalt Restock" width="600" height="450">
+            <div class="story-tile-body">
+              <span class="t-eyebrow">RESTOCKING FRIDAY · 10:00 EST</span>
+              <h2 class="t-h3" style="margin-top:0.35rem;">Vortex Court — Cobalt</h2>
+              <p style="color:var(--ink-secondary); font-size:0.9rem;">$160 · Full-grain Italian leather low-top restocking in US 8–12.</p>
+              <button type="button" class="btn-pill-dark" style="width:100%; min-height:44px;" data-notify-drop="Vortex Court — Cobalt">Notify Me</button>
+            </div>
+          </div>
+
+          <div class="story-tile">
+            <img src="assets/images/hoodie-black.jpg" alt="480gsm Studio Fleece Restock" width="600" height="450" style="object-position:50% 15%;">
+            <div class="story-tile-body">
+              <span class="t-eyebrow">DROP 05 · NEXT MONTH</span>
+              <h2 class="t-h3" style="margin-top:0.35rem;">Studio Fleece Capsule</h2>
+              <p style="color:var(--ink-secondary); font-size:0.9rem;">$125 · 480gsm heavyweight hoodies &amp; ripstop joggers.</p>
+              <button type="button" class="btn-pill-dark" style="width:100%; min-height:44px;" data-notify-drop="Studio Fleece Capsule">Notify Me</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Restock Alert Form -->
+        <div id="notifyPanel" style="margin-top:2.5rem; padding:2rem; border-radius:20px; background:var(--surface-gray); display:none;">
+          <h3 class="t-h3" id="notifyTitle">Set Drop Alert</h3>
+          <p style="font-size:0.9rem; color:var(--ink-secondary); margin:0.35rem 0 1rem;">Get an email the moment your size goes live.</p>
+          <form id="notifyForm" style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+            <select id="notifySize" class="field-input" style="width:auto; min-width:130px;" aria-label="Preferred size">
+              <option value="US 8">US 8</option>
+              <option value="US 9">US 9</option>
+              <option value="US 10" selected>US 10</option>
+              <option value="US 11">US 11</option>
+              <option value="Size L">Size L</option>
+            </select>
+            <input type="email" id="notifyEmail" class="field-input" style="flex:1; min-width:220px;" placeholder="you@domain.com" required aria-label="Email for alert">
+            <button type="submit" class="btn-pill-dark" style="min-height:44px;">Confirm Alert</button>
+          </form>
+          <p id="notifyStatus" style="display:none; color:var(--success); font-weight:600; font-size:0.88rem; margin:0.75rem 0 0;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sizing & 30-Day Free Wear-Test Returns -->
+    <section class="section-gray" id="support">
+      <div class="container">
+        <span class="t-eyebrow">SIZING &amp; RETURNS</span>
+        <h2 class="t-h2" style="margin-top:0.35rem; margin-bottom:2rem;">30-Day Free Wear-Test Returns</h2>
+
+        <div style="background:var(--surface-white); border-radius:20px; padding:1.5rem 2rem;">
+          <div class="faq-row is-open">
+            <button type="button" class="faq-btn" aria-expanded="true">
+              <span>How does the 30-day wear-test return policy work?</span>
+              <span data-faq-icon>−</span>
+            </button>
+            <div class="faq-panel">
+              Try your sneakers indoors or on clean dry pavement for up to 30 days. If the fit isn't right, swap sizes instantly for free or get a 100% refund within 48 hours of drop-off.
+            </div>
+          </div>
+          <div class="faq-row">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>How fast do in-stock orders ship?</span>
+              <span data-faq-icon>+</span>
+            </button>
+            <div class="faq-panel">
+              All in-stock sneakers and streetwear ship within 24 hours from our New York warehouse. Orders over $150 automatically unlock Free Express Shipping (2–3 business days).
+            </div>
+          </div>
+          <div class="faq-row" style="border-bottom:0;">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Should I size up or down on the Apex-01?</span>
+              <span data-faq-icon>+</span>
+            </button>
+            <div class="faq-panel">
+              88% of buyers say Apex-01 fits true to size. If you have wide feet or prefer extra toe room, we recommend going up 0.5 size.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="brand-wordmark" style="margin-bottom:0.75rem;">
+            <span>STRIDE</span>
+            <span class="brand-dot" aria-hidden="true"></span>
+          </div>
+          <p>214 Mercer Street, SoHo</p>
+          <p>New York, NY 10012</p>
+          <p style="margin-top:0.5rem;">Mon–Sat 10:00–20:00 · Sun 11:00–18:00</p>
+          <p style="margin-top:0.5rem;">support@stridefootwear.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="shop.html">All Sneakers &amp; Apparel</a>
+          <a href="product.html">STRIDE Apex-01 ($185)</a>
+          <a href="drops.html">Upcoming Drops</a>
+          <a href="shop.html">Heavyweight Fleece</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="drops.html#support">30-Day Free Wear-Test Returns</a>
+          <a href="product.html">US / UK / EU Size Guide</a>
+          <a href="drops.html">Restock Alerts</a>
+          <a href="drops.html#support">24-Hour Dispatch Info</a>
+        </div>
+        <div class="footer-col">
+          <h4>Free Express Shipping</h4>
+          <p>Orders over $150 ship free with 30-day no-questions-asked size exchanges.</p>
+          <button type="button" class="btn-pill-signal" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Your Bag</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 STRIDE FOOTWEAR INC. · ALL RIGHTS RESERVED</span>
+        <span>USE CODE <strong>STRIDE10</strong> FOR 10% OFF</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Slide-Out Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <h2 class="t-h3">Your Bag</h2>
+        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
+      </div>
+      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <div id="bagShipText" style="font-size:0.84rem;">Add $150 more for Free Express Shipping</div>
+        <div class="ship-bar-track"><div id="bagShipFill" class="ship-bar-fill" style="width:0%;"></div></div>
+      </div>
+      <div id="bagItemsList"></div>
+    </div>
+    <div style="border-top:1px solid var(--border-hairline); padding-top:1rem;">
+      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
+        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try STRIDE10)" aria-label="Promo code">
+        <button type="button" id="bagPromoBtn" class="btn-pill-light" style="min-height:44px; padding:0 1.15rem;">Apply</button>
+      </div>
+      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.75rem;"></p>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Subtotal</span>
+        <span id="bagSubtotal" class="t-num">$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Express Shipping</span>
+        <span id="bagShippingVal" class="t-num">$0.00</span>
+      </div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--success);">
+        <span>Discount</span>
+        <span id="bagDiscountVal" class="t-num">-$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
+        <span>Total</span>
+        <span id="bagTotal" class="t-num">$0.00</span>
+      </div>
+      <form id="bagCheckoutForm" novalidate style="display:flex; flex-direction:column; gap:0.6rem;">
+        <input type="text" id="chkName" class="field-input" placeholder="Full Name" required aria-label="Full Name">
+        <input type="email" id="chkEmail" class="field-input" placeholder="Email Address" required aria-label="Email Address">
+        <input type="text" id="chkAddress" class="field-input" placeholder="Shipping Street, City & ZIP" required aria-label="Shipping Address">
+        <button type="submit" class="btn-pill-dark" style="width:100%; margin-top:0.25rem;">Checkout Now →</button>
+      </form>
+      <p id="bagCheckoutMsg" style="display:none; font-size:0.84rem; margin:0.75rem 0 0;"></p>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="assets/js/stride-app.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Live 1-second countdown timer
+      document.querySelectorAll("[data-countdown]").forEach((el) => {
+        let secs = Number(el.getAttribute("data-countdown")) || 86400;
+        const tick = () => {
+          const h = String(Math.floor(secs / 3600)).padStart(2, "0");
+          const m = String(Math.floor((secs % 3600) / 60)).padStart(2, "0");
+          const s = String(secs % 60).padStart(2, "0");
+          el.textContent = `${h}:${m}:${s}`;
+          if (secs > 0) secs--;
+        };
+        tick();
+        setInterval(tick, 1000);
+      });
+
+      let selectedDrop = "";
+      document.querySelectorAll("[data-notify-drop]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedDrop = btn.getAttribute("data-notify-drop");
+          document.getElementById("notifyPanel").style.display = "block";
+          document.getElementById("notifyTitle").textContent = `Drop Alert: ${selectedDrop}`;
+          document.getElementById("notifyStatus").style.display = "none";
+          document.getElementById("notifyEmail").focus();
+        });
+      });
+
+      document.getElementById("notifyForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const email = document.getElementById("notifyEmail").value.trim();
+        const size = document.getElementById("notifySize").value;
+        const st = document.getElementById("notifyStatus");
+        st.style.display = "block";
+        st.textContent = `Alert confirmed for ${selectedDrop || "Next Drop"} (${size}) — we will email ${email} before launch.`;
+        e.target.reset();
+      });
+    });
+  </script>
+</body>
+</html>

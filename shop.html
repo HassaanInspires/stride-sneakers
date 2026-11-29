@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Releases — STRIDE Sneakers &amp; Streetwear</title>
+  <meta name="description" content="Filter and shop STRIDE sneakers, trail runners, and 480gsm heavyweight streetwear. Free express shipping over $150.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/stride.css">
+</head>
+<body>
+  <div class="promo-strip">
+    Free Express Shipping over $150 · 30-Day Free Wear-Test Returns · Use code <strong>STRIDE10</strong> for 10% off
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark" aria-label="STRIDE Home">
+        <span>STRIDE</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="drops.html" class="nav-link">Drops</a>
+        <a href="shop.html" class="nav-link" aria-current="page">Shop</a>
+        <a href="product.html" class="nav-link">Apex-01</a>
+        <a href="drops.html#support" class="nav-link">Sizing &amp; Returns</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-pill-btn" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count-badge t-num" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="t-h2">Home</a>
+    <a href="drops.html" class="t-h2">Drops</a>
+    <a href="shop.html" class="t-h2">Shop All</a>
+    <a href="product.html" class="t-h2">Apex-01</a>
+    <a href="drops.html#support" class="t-h2">Sizing &amp; Returns</a>
+  </div>
+
+  <main>
+    <section class="section-pad" style="padding-top:2.5rem;">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; margin-bottom:2rem;">
+          <div>
+            <span class="t-eyebrow">FW26 COLLECTION</span>
+            <h1 class="t-h2" style="margin-top:0.35rem;">All Releases</h1>
+          </div>
+          <div style="display:flex; align-items:center; gap:1rem;">
+            <span id="shopCountLabel" style="font-size:0.9rem; color:var(--ink-secondary);">Showing 6 of 6 items</span>
+            <select id="shopSort" class="field-input" style="width:auto; min-width:170px;" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-pills-row" style="margin-bottom:2rem;" role="group" aria-label="Filter by category">
+          <button type="button" class="pill-chip is-active" data-cat-filter="all">All (6)</button>
+          <button type="button" class="pill-chip" data-cat-filter="sneakers">Sneakers (4)</button>
+          <button type="button" class="pill-chip" data-cat-filter="apparel">Streetwear (2)</button>
+          <button type="button" class="pill-chip" data-cat-filter="under150">Under $150</button>
+        </div>
+
+        <div class="product-grid-3" id="catalogGrid">
+          <article class="product-card" data-cat="sneakers" data-price="185">
+            <a href="product.html?id=apex-black" class="product-media">
+              <img src="assets/images/apex-black.jpg" alt="STRIDE Apex-01 Obsidian Signal" width="600" height="600">
+              <span class="product-badge is-signal">New Drop</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">STRIDE Apex-01</h2><span class="t-num" style="font-weight:700;">$185</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Obsidian / Signal · True to Size</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="apex-black" data-name="STRIDE Apex-01" data-color="Obsidian / Signal" data-size="US 10" data-price="185" data-img="assets/images/apex-black.jpg">Quick Add (US 10)</button>
+          </article>
+
+          <article class="product-card" data-cat="sneakers" data-price="185">
+            <a href="product.html?id=apex-bone" class="product-media">
+              <img src="assets/images/apex-bone.jpg" alt="STRIDE Apex-01 Bone Chalk" width="600" height="600">
+              <span class="product-badge">Restocked</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">STRIDE Apex-01</h2><span class="t-num" style="font-weight:700;">$185</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Bone / Chalk · True to Size</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="apex-bone" data-name="STRIDE Apex-01" data-color="Bone / Chalk" data-size="US 9.5" data-price="185" data-img="assets/images/apex-bone.jpg">Quick Add (US 9.5)</button>
+          </article>
+
+          <article class="product-card" data-cat="sneakers" data-price="160">
+            <a href="product.html?id=vortex-white" class="product-media">
+              <img src="assets/images/vortex-white.jpg" alt="Vortex Court Low" width="600" height="600">
+              <span class="product-badge">Best Seller</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">Vortex Court Low</h2><span class="t-num" style="font-weight:700;">$160</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Optic White / Cobalt · Full-Grain Leather</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="vortex-white" data-name="Vortex Court Low" data-color="Optic White / Cobalt" data-size="US 10" data-price="160" data-img="assets/images/vortex-white.jpg">Quick Add (US 10)</button>
+          </article>
+
+          <article class="product-card" data-cat="sneakers" data-price="195">
+            <a href="product.html?id=trail-orange" class="product-media">
+              <img src="assets/images/trail-orange.jpg" alt="Terra Lug Trail" width="600" height="600">
+              <span class="product-badge">All-Weather</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">Terra Lug Trail</h2><span class="t-num" style="font-weight:700;">$195</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Signal Orange / Charcoal · Grip Outsole</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="trail-orange" data-name="Terra Lug Trail" data-color="Signal Orange / Charcoal" data-size="US 10.5" data-price="195" data-img="assets/images/trail-orange.jpg">Quick Add (US 10.5)</button>
+          </article>
+
+          <article class="product-card" data-cat="apparel" data-price="125">
+            <a href="product.html?id=hoodie-black" class="product-media">
+              <img src="assets/images/hoodie-black.jpg" alt="Studio Box Hoodie" width="600" height="600" style="object-position:50% 15%;">
+              <span class="product-badge">480gsm</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">Studio Box Hoodie</h2><span class="t-num" style="font-weight:700;">$125</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Washed Charcoal · Relaxed Fit</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="hoodie-black" data-name="Studio Box Hoodie" data-color="Washed Charcoal" data-size="Size L" data-price="125" data-img="assets/images/hoodie-black.jpg">Quick Add (Size L)</button>
+          </article>
+
+          <article class="product-card" data-cat="apparel" data-price="110">
+            <a href="product.html?id=jogger-black" class="product-media">
+              <img src="assets/images/onfoot-concrete.jpg" alt="Ripstop Track Jogger" width="600" height="600">
+              <span class="product-badge">Water-Repellent</span>
+            </a>
+            <div>
+              <div style="display:flex; justify-content:space-between;"><h2 class="t-h3" style="font-size:1.1rem;">Ripstop Track Jogger</h2><span class="t-num" style="font-weight:700;">$110</span></div>
+              <p style="font-size:0.86rem; color:var(--ink-secondary); margin:0.2rem 0 0;">Jet Black · Tapered Ankle Cuff</p>
+            </div>
+            <button type="button" class="card-quick-btn" data-quick-add="jogger-black" data-name="Ripstop Track Jogger" data-color="Jet Black" data-size="Size M" data-price="110" data-img="assets/images/onfoot-concrete.jpg">Quick Add (Size M)</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="brand-wordmark" style="margin-bottom:0.75rem;">
+            <span>STRIDE</span>
+            <span class="brand-dot" aria-hidden="true"></span>
+          </div>
+          <p>214 Mercer Street, SoHo</p>
+          <p>New York, NY 10012</p>
+          <p style="margin-top:0.5rem;">Mon–Sat 10:00–20:00 · Sun 11:00–18:00</p>
+          <p style="margin-top:0.5rem;">support@stridefootwear.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="shop.html">All Sneakers &amp; Apparel</a>
+          <a href="product.html">STRIDE Apex-01 ($185)</a>
+          <a href="drops.html">Upcoming Drops</a>
+          <a href="shop.html">Heavyweight Fleece</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="drops.html#support">30-Day Free Wear-Test Returns</a>
+          <a href="product.html">US / UK / EU Size Guide</a>
+          <a href="drops.html">Restock Alerts</a>
+          <a href="drops.html#support">24-Hour Dispatch Info</a>
+        </div>
+        <div class="footer-col">
+          <h4>Free Express Shipping</h4>
+          <p>Orders over $150 ship free with 30-day no-questions-asked size exchanges.</p>
+          <button type="button" class="btn-pill-signal" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Your Bag</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 STRIDE FOOTWEAR INC. · ALL RIGHTS RESERVED</span>
+        <span>USE CODE <strong>STRIDE10</strong> FOR 10% OFF</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Slide-Out Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <h2 class="t-h3">Your Bag</h2>
+        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
+      </div>
+      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-hairline);">
+        <div id="bagShipText" style="font-size:0.84rem;">Add $150 more for Free Express Shipping</div>
+        <div class="ship-bar-track"><div id="bagShipFill" class="ship-bar-fill" style="width:0%;"></div></div>
+      </div>
+      <div id="bagItemsList"></div>
+    </div>
+    <div style="border-top:1px solid var(--border-hairline); padding-top:1rem;">
+      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
+        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try STRIDE10)" aria-label="Promo code">
+        <button type="button" id="bagPromoBtn" class="btn-pill-light" style="min-height:44px; padding:0 1.15rem;">Apply</button>
+      </div>
+      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.75rem;"></p>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Subtotal</span>
+        <span id="bagSubtotal" class="t-num">$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-secondary);">Express Shipping</span>
+        <span id="bagShippingVal" class="t-num">$0.00</span>
+      </div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--success);">
+        <span>Discount</span>
+        <span id="bagDiscountVal" class="t-num">-$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
+        <span>Total</span>
+        <span id="bagTotal" class="t-num">$0.00</span>
+      </div>
+      <form id="bagCheckoutForm" novalidate style="display:flex; flex-direction:column; gap:0.6rem;">
+        <input type="text" id="chkName" class="field-input" placeholder="Full Name" required aria-label="Full Name">
+        <input type="email" id="chkEmail" class="field-input" placeholder="Email Address" required aria-label="Email Address">
+        <input type="text" id="chkAddress" class="field-input" placeholder="Shipping Street, City & ZIP" required aria-label="Shipping Address">
+        <button type="submit" class="btn-pill-dark" style="width:100%; margin-top:0.25rem;">Checkout Now →</button>
+      </form>
+      <p id="bagCheckoutMsg" style="display:none; font-size:0.84rem; margin:0.75rem 0 0;"></p>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="assets/js/stride-app.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const grid = document.getElementById("catalogGrid");
+      const cards = Array.from(grid.querySelectorAll(".product-card"));
+
+      function applyFilter(cat) {
+        let visible = 0;
+        cards.forEach((c) => {
+          const match =
+            cat === "all" ||
+            (cat === "under150" && Number(c.getAttribute("data-price")) < 150) ||
+            c.getAttribute("data-cat") === cat;
+          c.style.display = match ? "flex" : "none";
+          if (match) visible++;
+        });
+        document.getElementById("shopCountLabel").textContent = `Showing ${visible} of ${cards.length} items`;
+      }
+
+      document.querySelectorAll("[data-cat-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-cat-filter]").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          applyFilter(btn.getAttribute("data-cat-filter"));
+        });
+      });
+
+      document.getElementById("shopSort").addEventListener("change", (e) => {
+        const val = e.target.value;
+        const sorted = [...cards].sort((a, b) => {
+          const pa = Number(a.getAttribute("data-price"));
+          const pb = Number(b.getAttribute("data-price"));
+          if (val === "low") return pa - pb;
+          if (val === "high") return pb - pa;
+          return 0;
+        });
+        sorted.forEach((c) => grid.appendChild(c));
+      });
+
+      document.querySelectorAll("[data-quick-add]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          window.StrideStore.addItem({
+            id: btn.getAttribute("data-quick-add"),
+            name: btn.getAttribute("data-name"),
+            colorway: btn.getAttribute("data-color"),
+            size: btn.getAttribute("data-size"),
+            price: Number(btn.getAttribute("data-price")),
+            img: btn.getAttribute("data-img")
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
